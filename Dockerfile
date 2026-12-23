@@ -27,6 +27,7 @@ EXPOSE 8080
 EXPOSE 9090
 
 ENV TZ=Europe/Amsterdam
+ENV PORT=8080
 
 WORKDIR /home/webgoat
 ENTRYPOINT [ "java", \

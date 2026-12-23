@@ -21,6 +21,10 @@ public class AcmeChallengeValve extends ValveBase {
               + ".T8LraeNiiB8tP7n2qn8Jyr0neX-sHDtJsTT-VOQQgGs")
           .getBytes(StandardCharsets.US_ASCII);
 
+  public AcmeChallengeValve() {
+    setAsyncSupported(true);
+  }
+
   @Override
   public void invoke(Request request, Response response) throws IOException, ServletException {
     if (CHALLENGE_PATH.equals(request.getRequestURI())) {
